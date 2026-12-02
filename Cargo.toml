@@ -1,6 +1,6 @@
 [package]
 name = "agent-netproxy"
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 description = "Local HTTP CONNECT proxy for coding agents: tags traffic per provider, drops telemetry hosts, logs one event per connection, reports what worked when"
 license = "MIT"
