@@ -1,0 +1,22 @@
+[package]
+name = "agent-netproxy"
+version = "0.4.1"
+edition = "2021"
+description = "Local HTTP CONNECT proxy for coding agents: tags traffic per provider, drops telemetry hosts, logs one event per connection, reports what worked when"
+license = "MIT"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "macros", "sync", "time", "signal"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
